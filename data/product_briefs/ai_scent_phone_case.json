@@ -1,0 +1,22 @@
+{
+  "name": "MoodMist AI Phone Case",
+  "category": "accessory",
+  "product_brief": "A phone case that uses AI mood detection to trigger LED color shifts and release mood-matched scent cartridges throughout the day.",
+  "target_market": "Trend-sensitive Gen Z smartphone users and social sharers",
+  "price_range": "人民币 399-499 元",
+  "competitor_refs": ["Casetify", "Novelty phone gadgets"],
+  "research_goal": "Assess whether the concept deserves prototype investment or should be killed early.",
+  "concept_tags": ["phone-case", "scent", "ai", "gimmick", "novelty", "refill"],
+  "differentiators": ["AI mood adaptation", "replaceable scent cartridges", "socially visible LED cues"],
+  "features": ["phone-case", "scent refill", "LED mood ring", "app control"],
+  "assumptions": [
+    "Novelty can create enough demand to justify a premium accessory price.",
+    "Users will enjoy emotional personalization without worrying about scent fatigue.",
+    "Social shareability can offset weak functional utility."
+  ],
+  "constraints": ["The concept must justify its price without recurring subscription or service layers."],
+  "prototype_cost_level": "medium",
+  "supply_chain_complexity": "high",
+  "validation_cycle": "Accessory prototype",
+  "strategic_fit": "Weak strategic fit unless repeat usage and willingness to pay are proven fast."
+}

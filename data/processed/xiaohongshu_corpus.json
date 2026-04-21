@@ -1,0 +1,158 @@
+[
+  {
+    "id": "xhs-oe-001",
+    "title": "通勤两周后，我终于理解开放式耳机的意义",
+    "snippet": "颜值在线，佩戴舒服，过马路能听见车声，但办公室里漏音还是会尴尬。 这条笔记同时验证了通勤安全感和漏音风险，是开放式耳机在小红书语境下的典型正反混合反馈。",
+    "source_name": "Xiaohongshu",
+    "source_type": "post",
+    "source_url": "https://example.com/xhs/open-ear-commute",
+    "published_at": "2026-04-11",
+    "metadata": {
+      "platform": "xiaohongshu",
+      "author_type": "ordinary_user",
+      "likes": 420,
+      "comments": 63,
+      "favorites": 192,
+      "is_sponsored": false,
+      "topic_tags": [
+        "开放式耳机",
+        "通勤",
+        "漏音",
+        "舒适度"
+      ],
+      "origin_query": "开放式耳机 通勤 漏音 舒适度",
+      "manual_summary": "这条笔记同时验证了通勤安全感和漏音风险，是开放式耳机在小红书语境下的典型正反混合反馈。",
+      "content_type": "post"
+    }
+  },
+  {
+    "id": "xhs-oe-002",
+    "title": "透明耳机和 Nothing 风格真的很搭",
+    "snippet": "质感很好，出片很强，通勤和办公室都能戴，但低音党可能不会满意。 这类内容更偏设计和种草价值，能帮助判断外观语言是否契合目标人群。",
+    "source_name": "Xiaohongshu",
+    "source_type": "post",
+    "source_url": "https://example.com/xhs/open-ear-design",
+    "published_at": "2026-04-13",
+    "metadata": {
+      "platform": "xiaohongshu",
+      "author_type": "design_creator",
+      "likes": 268,
+      "comments": 28,
+      "favorites": 110,
+      "is_sponsored": false,
+      "topic_tags": [
+        "Nothing 风格",
+        "透明设计",
+        "开放式耳机",
+        "通勤"
+      ],
+      "origin_query": "Nothing 风格 开放式耳机 颜值 通勤",
+      "manual_summary": "这类内容更偏设计和种草价值，能帮助判断外观语言是否契合目标人群。",
+      "content_type": "post"
+    }
+  },
+  {
+    "id": "xhs-mc-001",
+    "title": "透明耳机盒加录音夹，颜值真的很杀",
+    "snippet": "小红书上很容易被种草，透明设计和一键记录灵感很有吸引力，但录音时别人会不会紧张是个问题。 这个样本适合验证设计吸引力与隐私焦虑同时存在的场景，是 MemoClip 这类概念的核心冲突证据。",
+    "source_name": "Xiaohongshu",
+    "source_type": "post",
+    "source_url": "https://example.com/xhs/memoclip-design",
+    "published_at": "2026-04-09",
+    "metadata": {
+      "platform": "xiaohongshu",
+      "author_type": "tech_creator",
+      "likes": 502,
+      "comments": 74,
+      "favorites": 248,
+      "is_sponsored": false,
+      "topic_tags": [
+        "透明设计",
+        "录音夹",
+        "灵感记录",
+        "AI 硬件"
+      ],
+      "origin_query": "录音夹 灵感记录 透明设计 隐私",
+      "manual_summary": "这个样本适合验证设计吸引力与隐私焦虑同时存在的场景，是 MemoClip 这类概念的核心冲突证据。",
+      "content_type": "post"
+    }
+  },
+  {
+    "id": "xhs-mc-002",
+    "title": "灵感记录很爽，但也很像会被同事误会的设备",
+    "snippet": "不用掏手机确实方便，不过会议场景下录音状态不清晰会有隐私和社交尴尬。 这条内容更像真实使用阻力，说明社交接受度和信任提示是概念能否成立的门槛。",
+    "source_name": "Xiaohongshu",
+    "source_type": "post",
+    "source_url": "https://example.com/xhs/memoclip-privacy",
+    "published_at": "2026-04-15",
+    "metadata": {
+      "platform": "xiaohongshu",
+      "author_type": "ordinary_user",
+      "likes": 230,
+      "comments": 56,
+      "favorites": 102,
+      "is_sponsored": false,
+      "topic_tags": [
+        "会议场景",
+        "隐私",
+        "录音状态",
+        "效率工具"
+      ],
+      "origin_query": "录音设备 会议 隐私 社交尴尬",
+      "manual_summary": "这条内容更像真实使用阻力，说明社交接受度和信任提示是概念能否成立的门槛。",
+      "content_type": "post"
+    }
+  },
+  {
+    "id": "xhs-sc-001",
+    "title": "香薰手机壳上镜是真的，但一周后会不会吃灰也是真的",
+    "snippet": "出片很强，也容易被种草，可是新鲜感过去后使用场景不清晰，补充装还麻烦。 这类笔记很适合判断配件类概念是否只是社交展示道具，而不是高频使用产品。",
+    "source_name": "Xiaohongshu",
+    "source_type": "post",
+    "source_url": "https://example.com/xhs/scent-case",
+    "published_at": "2026-04-18",
+    "metadata": {
+      "platform": "xiaohongshu",
+      "author_type": "lifestyle_creator",
+      "likes": 360,
+      "comments": 89,
+      "favorites": 155,
+      "is_sponsored": false,
+      "topic_tags": [
+        "手机壳",
+        "香薰",
+        "新鲜感",
+        "吃灰"
+      ],
+      "origin_query": "香薰 手机壳 新鲜感 吃灰",
+      "manual_summary": "这类笔记很适合判断配件类概念是否只是社交展示道具，而不是高频使用产品。",
+      "content_type": "post"
+    }
+  },
+  {
+    "id": "xhs-mc-003",
+    "title": "合作体验：录音夹颜值很高，但会议里还是担心别人误会",
+    "snippet": "虽然是合作体验，但录音状态如果不够明确，开会时还是会让人紧张。 保留一条标注了合作属性的样本，方便后续做广告偏差降权。",
+    "source_name": "Xiaohongshu",
+    "source_type": "post",
+    "source_url": "https://example.com/xhs/memoclip-sponsored",
+    "published_at": "2026-04-19",
+    "metadata": {
+      "platform": "xiaohongshu",
+      "author_type": "tech_creator",
+      "likes": 188,
+      "comments": 22,
+      "favorites": 67,
+      "is_sponsored": true,
+      "topic_tags": [
+        "合作",
+        "录音夹",
+        "隐私",
+        "会议"
+      ],
+      "origin_query": "录音夹 合作 会议 隐私",
+      "manual_summary": "保留一条标注了合作属性的样本，方便后续做广告偏差降权。",
+      "content_type": "post"
+    }
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "name": "Adaptive Open Earbuds",
+  "category": "audio",
+  "product_brief": "Design-forward open-ear earbuds for urban commuters and hybrid workers, optimized for safe listening, clear calls, and all-day comfort.",
+  "target_market": "Urban commuters, hybrid workers, and fitness-minded professionals",
+  "price_range": "人民币 899-999 元",
+  "competitor_refs": ["Shokz OpenFit", "Huawei FreeClip", "Nothing Ear"],
+  "research_goal": "Decide whether the concept is strong enough for a pilot consumer hardware launch.",
+  "concept_tags": ["open-ear", "commute", "fitness", "call-quality", "battery", "design"],
+  "differentiators": ["lightweight clip-on fit", "strong call quality", "distinctive industrial design"],
+  "features": ["multipoint switching", "long-session comfort", "situational awareness", "8-hour battery"],
+  "assumptions": [
+    "Users will trade some bass response for comfort and safety.",
+    "The design can stand out without needing a long explanation.",
+    "Call quality matters more than ANC for the core segment."
+  ],
+  "constraints": ["Must feel meaningfully different from generic sealed earbuds."],
+  "prototype_cost_level": "high",
+  "supply_chain_complexity": "high",
+  "validation_cycle": "EVT pilot",
+  "strategic_fit": "Strong fit for a design-forward consumer audio brand."
+}

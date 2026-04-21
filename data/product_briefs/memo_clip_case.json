@@ -1,0 +1,22 @@
+{
+  "name": "MemoClip Earbuds Case",
+  "category": "wearable",
+  "product_brief": "A transparent earbuds case with a detachable AI voice-note clip that captures ideas, summarizes them, and syncs to your notes app.",
+  "target_market": "Creators, students, and meeting-heavy professionals",
+  "price_range": "人民币 1299-1499 元",
+  "competitor_refs": ["Plaud Note", "Rabbit r1", "Nothing Ear"],
+  "research_goal": "Determine whether this concept should move from idea to EVT prototype.",
+  "concept_tags": ["voice-capture", "notes", "clip", "ai", "privacy", "design"],
+  "differentiators": ["detachable capture clip", "one-tap note flow", "transparent case identity"],
+  "features": ["voice capture", "notes sync", "visible recording state", "detachable wearable clip"],
+  "assumptions": [
+    "Bundling capture hardware with an earbuds case increases daily retention.",
+    "The product can beat phone voice memos by reducing friction enough to change behavior.",
+    "Privacy concerns can be managed with strong visual trust cues."
+  ],
+  "constraints": ["The device cannot feel like two unrelated gadgets taped together."],
+  "prototype_cost_level": "high",
+  "supply_chain_complexity": "high",
+  "validation_cycle": "EVT prototype",
+  "strategic_fit": "Interesting adjacency if it becomes a repeat workflow tool, not just a clever bundle."
+}
